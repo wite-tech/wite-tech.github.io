@@ -1,4 +1,5 @@
-window.WITENOVA_GAMES = [
+window.WITENOVA_GAMES = 
+[
   {
     "id": "1x1-street-football",
     "title": "1x1 Street Football: mini soccer PvP",
@@ -19,11 +20,26 @@ window.WITENOVA_GAMES = [
     }
   },
   {
+    "id": "agent-skunk",
+    "title": "Agent Skunk: Stink Ops",
+    "description": "A playful stealth-action concept starring an unlikely agent, strange missions, and messy tactical solutions.",
+    "status": "Available Now",
+    "featuredRank": 2,
+    "image": "assets/games/agent-skunk.webp",
+    "platforms": {
+      "playstation": "https://store.playstation.com/en-us/concept/10017729",
+      "xbox": "coming-soon",
+      "nintendo": "coming-soon",
+      "steam": "coming-soon",
+      "epic": "coming-soon"
+    }
+  },
+  {
     "id": "frankenstein",
     "title": "Frankenstein: Awakening of Horror",
     "description": "A gothic horror project inspired by forbidden science, abandoned places, and the fear of what should never have been awakened.",
     "status": "Available Now",
-    "featuredRank": 2,
+    "featuredRank": 3,
     "image": "assets/games/frankenstein.webp",
     "platforms": {
       "playstation": "https://store.playstation.com/en-us/concept/10017279/",
@@ -85,21 +101,6 @@ window.WITENOVA_GAMES = [
     },
     "platformActions": {
       "steam": "wishlist"
-    }
-  },
-  {
-    "id": "agent-skunk",
-    "title": "Agent Skunk: Stink Ops",
-    "description": "A playful stealth-action concept starring an unlikely agent, strange missions, and messy tactical solutions.",
-    "status": "Coming Soon",
-    "featuredRank": 3,
-    "image": "assets/games/agent-skunk.webp",
-    "platforms": {
-      "playstation": "https://store.playstation.com/en-us/concept/10017729",
-      "xbox": "coming-soon",
-      "nintendo": "coming-soon",
-      "steam": "coming-soon",
-      "epic": "coming-soon"
     }
   },
   {
@@ -240,7 +241,7 @@ window.WITENOVA_GAMES = [
   {
     "id": "alert-exposure",
     "title": "ALERT: EXPOSURE",
-    "description": "A suspense-driven project built around exposure, surveillance, and the escalating fear of being discovered. ",
+    "description": "A suspense-driven project built around exposure, surveillance, and the escalating fear of being discovered.",
     "status": "Announced",
     "featuredRank": null,
     "image": "assets/games/alert-exposure.webp",
